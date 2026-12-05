@@ -3,8 +3,8 @@
 # SPDX-PackageHomePage: https://github.com/paxx12-snapmaker-u1/SnapmakerU1-Extended-Firmware
 # SPDX-FileCopyrightText: Copyright (c) 2026 @paxx12
 
-GIT_URL=https://github.com/suchmememanyskill/OpenRFID.git
-GIT_SHA=302f63e32b30c41dc47792b5351650d88bb48c2a
+GIT_URL=https://github.com/Links2004/OpenRFID.git
+GIT_SHA=1aabbec6e7e3be4503b06059edf075e83c766c6e
 
 if [[ -z "$CREATE_FIRMWARE" ]]; then
   echo "Error: This script should be run within the create_firmware.sh environment."
